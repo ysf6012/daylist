@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daylist</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f3;color:#19352d;font:16px system-ui}main{max-width:640px;margin:8vh auto;padding:28px;background:white;border-radius:20px;box-shadow:0 8px 32px #19352d18}h1{margin:0;font-size:2.5rem}p{color:#49665b}form,li{display:flex;gap:10px;align-items:center}input[type=text]{flex:1;min-width:0;padding:12px;border:1px solid #9ab0a5;border-radius:8px;font:inherit}button{background:#24684e;color:white;border:0;padding:12px;border-radius:8px;cursor:pointer;font:inherit}ul{padding:0;list-style:none}li{padding:12px 0;border-bottom:1px solid #dde7e1}li span{flex:1;overflow-wrap:anywhere}.done{text-decoration:line-through;color:#607369}li button{background:#e5eee9;color:#19352d}progress{width:100%;accent-color:#24684e}footer{font-size:13px;color:#49665b}
+</style>
+<main>
+<h1>Daylist</h1>
+<p>A simple daily task planner. Your list stays in this browser.</p>
+<form id="form"><input id="task" type="text" maxlength="200" placeholder="Add a task" aria-label="Task" required><button>Add</button></form>
+<p id="status" aria-live="polite"></p><progress id="progress" max="1" value="0"></progress>
+<ul id="list"></ul>
+<footer id="storage"></footer>
+</main>
+<script src="planner.js"></script>
+</html>
